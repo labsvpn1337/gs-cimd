@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githack.com/labsvpn1337/gs-cimd/main/client2.json", "client_name": "GS Test Client", "client_uri": "https://example.com", "redirect_uris": ["http://localhost:9999/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "application_type": "native", "token_endpoint_auth_method": "none"}
